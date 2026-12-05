@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Anchal | A Little Surprise ❤️</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="sparkles" id="sparkles"></div>
+    <div class="floating-hearts" id="hearts"></div>
+
+    <!-- PASSWORD SCREEN -->
+    <section class="screen active" id="loginScreen">
+
+        <div class="login-card">
+
+            <div class="top-ribbon">A LITTLE SURPRISE 🎀</div>
+
+            <div class="main-heart">💗</div>
+
+            <p class="eyebrow">MADE WITH LOVE FOR</p>
+
+            <h1>Anchal<span>!</span></h1>
+
+            <p class="intro">
+                Five years of friendship,<br>
+                countless memories and a forever promise.
+            </p>
+
+            <div class="divider">
+                <span>✦</span> ✧ <span>✦</span>
+            </div>
+
+            <div class="lock-icon">🔐</div>
+
+            <h2>A little secret...</h2>
+
+            <p class="small-text">
+                Enter the Jatin's Date Of Birth.
+            </p>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter secret code"
+                maxlength="6"
+                inputmode="numeric"
+                onkeydown="if(event.key === 'Enter') unlock()"
+            >
+
+            <button class="primary-btn" onclick="unlock()">
+                Unlock My Surprise <span>♡</span>
+            </button>
+
+            <p id="errorMessage"></p>
+
+            <p class="footer-note">With lots of love, Mine Pineapple 🍍</p>
+
+        </div>
+    </section>
+
+
+    <!-- BIRTHDAY WELCOME SCREEN -->
+    <section class="screen" id="birthdayScreen">
+
+        <div class="birthday-card">
+
+            <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+
+            <div class="birthday-crown">👑</div>
+
+            <h1 class="birthday-heading">
+                Happy Birthday
+                <span>Pineaplle</span>
+            </h1>
+
+            <p class="birthday-subtitle">
+                To the girl who accidentally became<br>
+                my favourite person Poore Jahaan mei.
+            </p>
+
+            <div class="gift-area">
+                <div class="gift-box" id="giftBox" onclick="openGift()">
+                    <div class="gift-lid"></div>
+                    <div class="gift-bow">🎀</div>
+                    <div class="gift-body">🎁</div>
+                </div>
+                <p class="gift-hint">Tap the gift to open it!</p>
+            </div>
+
+            <div id="giftReveal" class="gift-reveal">
+                <div class="reveal-heart">💖</div>
+                <h2>Surprise, Anchal!</h2>
+                <p>
+                    This little world has been created
+                    just for you.
+                </p>
+                <button class="primary-btn" onclick="showMemory()">
+                    Let's Begin Our Story →
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FIRST MEMORY SCREEN -->
+    <section class="screen" id="memoryScreen">
+
+        <div class="memory-card">
+
+            <p class="eyebrow">CHAPTER 01 · THE BEGINNING</p>
+
+            <div class="memory-icon">💌</div>
+
+            <h1>It all started with a text...</h1>
+
+            <div class="date-badge">
+                27 JANUARY 2022
+            </div>
+
+            <p class="memory-text">
+                Who knew that a simple story reply about
+                a new iPhone would turn into one of the
+                most beautiful friendships of my life? Jiske liye bhagwan ke bahut he 
+                jyada thankful hun buy one get one offer mila Ganga maa ki baat krha 
+            </p>
+
+            <p class="memory-text">
+                And three months later, you accidentally
+                said those magical words...
+            </p>
+
+            <div class="quote">
+                "Hum best friends hain na ab?" 🥹
+            </div>
+
+            <p class="memory-text">
+                Anchal, that little moment became the
+                beginning of something I never want to lose.
+            </p>
+
+            <button class="primary-btn" onclick="showNext()">
+                There's more to our story →
+            </button>
+
+            <p class="footer-note">Forever, Mine Pineapple 🍍</p>
+
+        </div>
+    </section>
+
+    <!-- CHAPTER 02: DABRA JOURNEY -->
+    <section class="screen" id="dabraScreen">
+        <div class="memory-card">
+            <p class="eyebrow">CHAPTER 02 · OUR FIRST JOURNEY</p>
+            <div class="memory-icon">🚆</div>
+            <h1>Ek safar, jo yaad reh gaya...</h1>
+            <div class="date-badge">DABRA · OUR FIRST TRAIN TRIP</div>
+            <p class="memory-text">
+                Pata hai Baby, Dabra jaana shayad duniya ke
+                liye ek normal train journey hogi...
+            </p>
+            <p class="memory-text">
+                Lekin mere liye woh special hai, kyunki hum
+                pehli baar saath mein kahin gaye the.
+            </p>
+            <p class="memory-text">
+                Kuch journeys destination ki wajah se nahi,
+                balki saath chalne wale Yaad rehti hai.
+            </p>
+            <button class="primary-btn" onclick="showTrust()">
+                Aage chalo, Pineapple ❤️
+            </button>
+        </div>
+    </section>
+
+    <!-- CHAPTER 03: TRUST -->
+    <section class="screen" id="trustScreen">
+        <div class="memory-card">
+            <p class="eyebrow">CHAPTER 03 · SOMETHING SPECIAL</p>
+            <div class="memory-icon">🤍</div>
+            <h1>Your Trust Means Everything</h1>
+
+            <div class="date-badge">A BOND BEYOND WORDS</div>
+
+            <div id="trustMessages" class="message-area">
+                <p class="memory-text">
+                    Anchal, tumhari ek baat mere liye bahut
+                    special hai...
+                </p>
+            </div>
+
+            <button class="primary-btn" onclick="revealTrust()">
+                Read My Heart ❤️
+            </button>
+
+            <button class="secondary-btn" onclick="showApology()">
+                Continue →
+            </button>
+        </div>
+    </section>
+
+    <!-- CHAPTER 04: APOLOGY -->
+    <section class="screen" id="apologyScreen">
+        <div class="memory-card">
+            <p class="eyebrow">CHAPTER 04 · SOMETHING I WANT TO SAY</p>
+            <div class="memory-icon">🥺</div>
+            <h1>A Little Sorry...</h1>
+
+            <div id="apologyMessages" class="message-area">
+                <p class="memory-text">
+                    Main perfect best friend nahi hoon...But mei try poora karta hun yr babeeee
+                    seriously.
+                </p>
+            </div>
+
+            <button class="primary-btn" onclick="revealApology()">
+                There's something I want to say
+            </button>
+
+            <button class="secondary-btn" onclick="showPromise()">
+                Next Chapter →
+            </button>
+        </div>
+    </section>
+
+    <!-- CHAPTER 05: FOREVER PROMISE -->
+    <section class="screen" id="promiseScreen">
+        <div class="memory-card">
+            <p class="eyebrow">CHAPTER 05 · A PROMISE FOREVER</p>
+            <div class="memory-icon">♾️</div>
+            <h1>One Promise, Forever.</h1>
+
+            <p class="memory-text">
+                Life mein kitne bhi Difficulties aa jaayein,
+                kitne bhi saal beet jaayein...
+            </p>
+
+            <div class="quote">
+                I will not leave you till my last breath. ❤️
+            </div>
+
+            <p class="memory-text">
+                Jitne bhi saaal hojaye par mei cahta hun ki yaar 
+                hum jaise aaj hai vese he rahe or humare ghar 
+                mei koi bhi problems aaye hum unsab se nikal kr bs 
+                sath rhe humesha humesha k liye. Or bs kabhi kisi chote mote reason se
+                ladenge nahi yaar hum Promise krte hai apas mei  
+
+            </p>
+
+            <p class="memory-text">
+                Aur jab kabhi life difficult lage, bas yaad
+                rakhna — hum dono saath hain, aur aakhir mein
+                sab achha hoga.
+            </p>
+
+            <button class="primary-btn" onclick="showFinalLetter()">
+                Open Your Special Letter 💌
+            </button>
+        </div>
+    </section>
+
+    <!-- CHAPTER 06: SPECIAL LETTER -->
+   
+<section class="screen" id="letterScreen">
+    <div class="memory-card">
+        <p class="eyebrow">CHAPTER 06 · FROM JATIN</p>
+
+        <div class="memory-icon">💌</div>
+
+        <h1>Dear Anchal...</h1>
+
+        <p class="memory-text">
+            Sabse pehle, Happy 23rd Birthday meri Pagal! ❤️
+        </p>
+
+        <div class="quote">
+            Kuch log zindagi mein achanak aate hain,
+            lekin dheere-dheere zindagi ka sabse khoobsurat
+            hissa ban jaate hain. Tum mere liye wahi ho.
+        </div>
+
+        <h2>Before You Read...</h2>
+
+        <p class="memory-text">
+            Aaj main tumhe kuch aisa batana chahta hoon
+            jo shayad normal conversations mein kabhi
+            properly nahi keh paaya. Ye sirf birthday wish
+            nahi hai. Ye hamari kahani hai, hamari yaadein
+            hain, meri galtiyan hain, mere promises hain
+            aur un sab feelings ka collection hai jo main
+            tumhare liye apne dil mein rakhta hoon.
+        </p>
+
+        <h2>Chapter 1 — The Beginning ❤️</h2>
+
+        <p class="memory-text">
+            Mujhe aaj bhi hamari shuruaat yaad hai.
+            27 January 2022... tumhari iPhone wali story
+            aur mera us par reply karna. Us waqt mujhe
+            bilkul idea nahi tha ki ek normal sa reply
+            meri life ki itni beautiful friendship ki
+            beginning ban jayega.
+        </p>
+
+        <p class="memory-text">
+            Phir dheere-dheere baatein badhti gayi.
+            Aur lagbhag teen mahine baad tumne jab kaha
+            tha, "Hum bestfriend hai na ab", toh shayad
+            tumhe bhi nahi pata tha ki ye sentence mere
+            liye kitna special banne wala hai.
+        </p>
+
+        <div class="quote">
+            Ek reply se shuru hui kahani,
+            aaj meri life ki favourite memories mein se
+            ek ban chuki hai. 🍍
+        </div>
+
+        <h2>Chapter 2 — My Favourite Pagal</h2>
+
+        <p class="memory-text">
+            Baby , aap sach mein ek alag hi insaan ho.
+            Kabhi pagal, kabhi cute, kabhi irritating,
+            kabhi itni samajhdaar ki tumhari baatein
+            dil ko chhoo jaati hain. Lekin in sab ke
+            beech tum meri best BB ho, aur ye baat
+            mere liye bahut matter karti hai.
+        </p>
+
+        <p class="memory-text">
+            College ke baad Durga Khasta Corner,
+            hamari normal si baatein, chhoti-chhoti
+            memories aur woh orange T-shirt wala moment...
+            Shayad duniya ke liye ye sab normal ho,
+            lekin mere liye inmein bahut saari feelings
+            chhupi hui hain.
+        </p>
+
+        <h2>And This Is Only The Beginning...</h2>
+
+        <p class="memory-text">
+            Abhi mujhe tumhe bahut kuch batana hai.
+            Hamari Dabra journey, hamare fights,
+            tumhara trust, meri apologies aur woh saare
+            promises jo main tumse karna chahta hoon.
+        </p>
+
+        <p class="memory-text">
+            Isliye meri Pagalu, aaj bas itna yaad rakhna:
+            tum meri life ki bahut special person ho.
+            Aur main dil se chahta hoon ki tumhari life
+            hamesha happiness, success aur endless smiles
+            se bhari rahe.
+        </p>
+
+        <h2>Happy 23rd Birthday, Pineapple 🎂</h2>
+
+        <p class="memory-text">With all my love,</p>
+        <h2>Mine Chotu Sa Baby🍍</h2>
+    </div>
+
+    <button class="main-btn" onclick="showLastPage()">
+        One Last Surprise ❤️
+    </button>
+</section>
+
+<section class="screen" id="lastScreen">
+    <div class="glass-card">
+        <div class="big-heart">💗</div>
+
+        <h1>And Finally, Anchal...</h1>
+
+        <p>
+            Bache, chahe kitne bhi saal guzar jaayein,
+            chahe life humein kitna bhi busy kar de,
+            ek baat hamesha yaad rakhna...
+        </p>
+
+        <p>
+            Tumhara Jatin hamesha tumhare saath hai.
+            Happy Birthday, meri favourite person! ❤️
+        </p>
+
+        <h2>Mine Pineapple 🍍</h2>
+
+       <button class="main-btn" onclick="showCountdownPage()">
+    Next Chapter ❤️
+</button>
+    </div>
+</section>
+
+<section class="screen" id="countdownScreen">
+    <div class="glass-card countdown-card">
+
+        <div class="big-heart">💗</div>
+
+        <p class="eyebrow">TO BE CONTINUED...</p>
+
+        <h1>Our Story Isn't Over</h1>
+
+        <div class="quote">
+            NEXT CHAPTER ON<br>
+            <strong>27 JANUARY 2027 ❤️</strong>
+        </div>
+
+        <p class="memory-text">
+            Kuch kahaniyan khatam nahi hoti...
+            bas unka agla chapter aane mein thoda waqt lagta hai.
+        </p>
+
+        <div class="countdown-grid" id="countdown">
+            <div class="countdown-item">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+            <div class="countdown-item">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+            <div class="countdown-item">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+            <div class="countdown-item">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+        </div>
+
+        <h2>Mine Pineapple 🍍</h2>
+        <p class="memory-text">
+            See you in the next chapter, Anchal! ❤️
+        </p>
+
+    </div>
+</section>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
